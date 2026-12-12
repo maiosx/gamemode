@@ -17,4 +17,7 @@ To create gamemode.exe so you can pin it to your taskbar or start menu start a t
 
 python -m PyInstaller --noconsole --onefile --name "Game Mode" game_mode.py
 
+Claude artifact
+https://claude.ai/share/171d9013-80cc-4bfa-abe5-5b2ef3521f8a
+
 
