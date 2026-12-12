@@ -1,3 +1,5 @@
+<img width="1920" height="1080" alt="Preview" src="Preview.png" />
+
 ## About
 This application/script was made so I could run a game and automate the kill processes of current running apps and restore them after I am done gaming. I have an old GPU and running lumabar or wacOS (a rust based mac shell for Windows) sometimes slows down my computer
 and found no solution to the problem so I made one.
